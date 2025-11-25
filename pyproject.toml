@@ -1,0 +1,17 @@
+[project]
+name = "voodel"
+version = "0.0.1"
+description = "Voodoo of Models"
+requires-python = ">=3.8"
+dependencies = [
+    "click",
+    "datamodel-code-generator==0.35.0",
+    "pydantic",
+    "pymongo",
+]
+
+[project.scripts]
+voodel = "voodel.cli:main"
+
+[tool.setuptools.package-data]
+voodel = ["templates/*.jinja2"]
